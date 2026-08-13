@@ -22,7 +22,7 @@
 
   This is a free pattern gallery and source repository. See cycles/013-warden.md R7-A for the
   GitHub Pages commercial-use rule this page is written to stay clear of. The free content (5 full
-  downloads + a 49-tile preview gallery + the license/how-to content) is the substantive bulk of
+  downloads + the pack preview gallery + the license/how-to content) is the substantive bulk of
   the page; the paid pack is one ordinary outbound link, never the primary above-the-fold CTA.
 -->
 <html lang="en">
@@ -193,7 +193,10 @@
   .btn-header{
     font-size:14.5px;
     padding:9px 18px;
+    white-space:nowrap;
+    flex:0 0 auto;
   }
+  .lbl-short{ display:none; }
 
   /* ---------- hero ---------- */
   .hero{ padding-block:var(--sp-5) var(--sp-6); }
@@ -334,7 +337,7 @@
     max-width:var(--measure);
   }
 
-  /* ---------- gallery (49 preview thumbnails) ---------- */
+  /* ---------- gallery (preview thumbnails) ---------- */
   .gallery{ padding-block:var(--sp-6); border-top:1px solid var(--line); }
   .gallery-grid{
     display:grid;
@@ -530,6 +533,13 @@
 
   @media (max-width:640px){
     .nav-links{ display:none; }
+    .nav{ gap:10px; flex-wrap:nowrap; }
+    .logo{ min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .btn-header{ font-size:13px; padding:8px 13px; }
+  }
+  @media (max-width:430px){
+    .lbl-full{ display:none; }
+    .lbl-short{ display:inline; }
     :root{ --tile-size:110px; }
     .free-grid{ grid-template-columns:repeat(2,1fr); }
     .gallery-grid{ grid-template-columns:repeat(auto-fill, minmax(68px, 1fr)); }
@@ -559,7 +569,7 @@
       <a href="#pack">Full pack</a>
       <a href="#license">License</a>
     </nav>
-    <a class="btn btn-outline btn-header" href="#free">Download 5 free</a>
+    <a class="btn btn-outline btn-header" href="#free"><span class="lbl-full">Download 5 free</span><span class="lbl-short">Free tiles</span></a>
   </div>
 </header>
 
@@ -615,7 +625,7 @@
 
       <div class="free-grid">
         <div class="free-card">
-          <img src="assets/previews/ditsy-floral-01.jpg" alt="Ditsy floral seamless pattern tile — small daisies on a teal background, repeating" loading="lazy" width="400" height="400">
+          <img src="assets/previews/ditsy-floral-01.jpg" alt="Ditsy floral seamless pattern preview, tile 1" loading="lazy" width="400" height="400">
           <div class="free-card-body">
             <h3>Daisies &middot; Teal</h3>
             <p class="meta">JPG &middot; 4000&times;4000px</p>
@@ -623,7 +633,7 @@
           </div>
         </div>
         <div class="free-card">
-          <img src="assets/previews/ditsy-floral-10.jpg" alt="Ditsy floral seamless pattern tile — small sunflowers on a yellow background, repeating" loading="lazy" width="400" height="400">
+          <img src="assets/previews/ditsy-floral-10.jpg" alt="Ditsy floral seamless pattern preview, tile 10" loading="lazy" width="400" height="400">
           <div class="free-card-body">
             <h3>Sunflowers &middot; Yellow</h3>
             <p class="meta">JPG &middot; 4000&times;4000px</p>
@@ -631,7 +641,7 @@
           </div>
         </div>
         <div class="free-card">
-          <img src="assets/previews/ditsy-floral-20.jpg" alt="Ditsy floral seamless pattern tile — small poppies on a sage green background, repeating" loading="lazy" width="400" height="400">
+          <img src="assets/previews/ditsy-floral-20.jpg" alt="Ditsy floral seamless pattern preview, tile 20" loading="lazy" width="400" height="400">
           <div class="free-card-body">
             <h3>Poppies &middot; Sage</h3>
             <p class="meta">JPG &middot; 4000&times;4000px</p>
@@ -639,7 +649,7 @@
           </div>
         </div>
         <div class="free-card">
-          <img src="assets/previews/ditsy-floral-30.jpg" alt="Ditsy floral seamless pattern tile — small peonies on a sage green background, repeating" loading="lazy" width="400" height="400">
+          <img src="assets/previews/ditsy-floral-30.jpg" alt="Ditsy floral seamless pattern preview, tile 30" loading="lazy" width="400" height="400">
           <div class="free-card-body">
             <h3>Peonies &middot; Sage</h3>
             <p class="meta">JPG &middot; 4000&times;4000px</p>
@@ -647,7 +657,7 @@
           </div>
         </div>
         <div class="free-card">
-          <img src="assets/previews/ditsy-floral-45.jpg" alt="Ditsy floral seamless pattern tile — small poppies on a beige background, repeating" loading="lazy" width="400" height="400">
+          <img src="assets/previews/ditsy-floral-45.jpg" alt="Ditsy floral seamless pattern preview, tile 45" loading="lazy" width="400" height="400">
           <div class="free-card-body">
             <h3>Poppies &middot; Beige</h3>
             <p class="meta">JPG &middot; 4000&times;4000px</p>
@@ -664,69 +674,68 @@
     </div>
   </section>
 
-  <!-- ================= GALLERY (all 49 pack tiles, preview only) ================= -->
+  <!-- ================= GALLERY (pack tile previews) ================= -->
   <section class="gallery" id="gallery">
     <div class="wrap">
       <div class="section-head">
         <span class="kicker">Preview &mdash; not downloadable at this size</span>
-        <h2>All 49 patterns in the pack</h2>
+        <h2>Patterns in the pack</h2>
         <p class="section-sub">
-          Every tile in the companion 49-pattern pack, shown here as a small preview so you can see
+          A preview of the tiles in the companion pack, shown small so you can see
           the range before deciding whether to get the full pack. These previews are downscaled and
           compressed for the page &mdash; the pack itself ships each tile at full 4000&times;4000px.
         </p>
       </div>
 
       <div class="gallery-grid">
-        <img src="assets/previews/ditsy-floral-01.jpg" alt="Ditsy floral seamless pattern preview, tile 1 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-02.jpg" alt="Ditsy floral seamless pattern preview, tile 2 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-03.jpg" alt="Ditsy floral seamless pattern preview, tile 3 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-04.jpg" alt="Ditsy floral seamless pattern preview, tile 4 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-05.jpg" alt="Ditsy floral seamless pattern preview, tile 5 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-06.jpg" alt="Ditsy floral seamless pattern preview, tile 6 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-07.jpg" alt="Ditsy floral seamless pattern preview, tile 7 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-08.jpg" alt="Ditsy floral seamless pattern preview, tile 8 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-09.jpg" alt="Ditsy floral seamless pattern preview, tile 9 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-10.jpg" alt="Ditsy floral seamless pattern preview, tile 10 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-11.jpg" alt="Ditsy floral seamless pattern preview, tile 11 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-12.jpg" alt="Ditsy floral seamless pattern preview, tile 12 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-13.jpg" alt="Ditsy floral seamless pattern preview, tile 13 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-14.jpg" alt="Ditsy floral seamless pattern preview, tile 14 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-15.jpg" alt="Ditsy floral seamless pattern preview, tile 15 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-16.jpg" alt="Ditsy floral seamless pattern preview, tile 16 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-17.jpg" alt="Ditsy floral seamless pattern preview, tile 17 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-18.jpg" alt="Ditsy floral seamless pattern preview, tile 18 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-19.jpg" alt="Ditsy floral seamless pattern preview, tile 19 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-20.jpg" alt="Ditsy floral seamless pattern preview, tile 20 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-21.jpg" alt="Ditsy floral seamless pattern preview, tile 21 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-22.jpg" alt="Ditsy floral seamless pattern preview, tile 22 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-23.jpg" alt="Ditsy floral seamless pattern preview, tile 23 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-24.jpg" alt="Ditsy floral seamless pattern preview, tile 24 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-25.jpg" alt="Ditsy floral seamless pattern preview, tile 25 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-26.jpg" alt="Ditsy floral seamless pattern preview, tile 26 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-27.jpg" alt="Ditsy floral seamless pattern preview, tile 27 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-29.jpg" alt="Ditsy floral seamless pattern preview, tile 29 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-30.jpg" alt="Ditsy floral seamless pattern preview, tile 30 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-31.jpg" alt="Ditsy floral seamless pattern preview, tile 31 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-32.jpg" alt="Ditsy floral seamless pattern preview, tile 32 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-33.jpg" alt="Ditsy floral seamless pattern preview, tile 33 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-34.jpg" alt="Ditsy floral seamless pattern preview, tile 34 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-35.jpg" alt="Ditsy floral seamless pattern preview, tile 35 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-36.jpg" alt="Ditsy floral seamless pattern preview, tile 36 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-37.jpg" alt="Ditsy floral seamless pattern preview, tile 37 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-38.jpg" alt="Ditsy floral seamless pattern preview, tile 38 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-39.jpg" alt="Ditsy floral seamless pattern preview, tile 39 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-40.jpg" alt="Ditsy floral seamless pattern preview, tile 40 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-41.jpg" alt="Ditsy floral seamless pattern preview, tile 41 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-42.jpg" alt="Ditsy floral seamless pattern preview, tile 42 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-43.jpg" alt="Ditsy floral seamless pattern preview, tile 43 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-44.jpg" alt="Ditsy floral seamless pattern preview, tile 44 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-45.jpg" alt="Ditsy floral seamless pattern preview, tile 45 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-46.jpg" alt="Ditsy floral seamless pattern preview, tile 46 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-47.jpg" alt="Ditsy floral seamless pattern preview, tile 47 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-48.jpg" alt="Ditsy floral seamless pattern preview, tile 48 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-49.jpg" alt="Ditsy floral seamless pattern preview, tile 49 of 49" loading="lazy" width="400" height="400">
-        <img src="assets/previews/ditsy-floral-50.jpg" alt="Ditsy floral seamless pattern preview, tile 50 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-01.jpg" alt="Ditsy floral seamless pattern preview, tile 1" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-02.jpg" alt="Ditsy floral seamless pattern preview, tile 2" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-03.jpg" alt="Ditsy floral seamless pattern preview, tile 3" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-04.jpg" alt="Ditsy floral seamless pattern preview, tile 4" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-05.jpg" alt="Ditsy floral seamless pattern preview, tile 5" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-06.jpg" alt="Ditsy floral seamless pattern preview, tile 6" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-07.jpg" alt="Ditsy floral seamless pattern preview, tile 7" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-08.jpg" alt="Ditsy floral seamless pattern preview, tile 8" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-09.jpg" alt="Ditsy floral seamless pattern preview, tile 9" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-10.jpg" alt="Ditsy floral seamless pattern preview, tile 10" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-11.jpg" alt="Ditsy floral seamless pattern preview, tile 11" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-12.jpg" alt="Ditsy floral seamless pattern preview, tile 12" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-13.jpg" alt="Ditsy floral seamless pattern preview, tile 13" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-14.jpg" alt="Ditsy floral seamless pattern preview, tile 14" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-15.jpg" alt="Ditsy floral seamless pattern preview, tile 15" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-16.jpg" alt="Ditsy floral seamless pattern preview, tile 16" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-17.jpg" alt="Ditsy floral seamless pattern preview, tile 17" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-18.jpg" alt="Ditsy floral seamless pattern preview, tile 18" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-19.jpg" alt="Ditsy floral seamless pattern preview, tile 19" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-20.jpg" alt="Ditsy floral seamless pattern preview, tile 20" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-21.jpg" alt="Ditsy floral seamless pattern preview, tile 21" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-22.jpg" alt="Ditsy floral seamless pattern preview, tile 22" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-23.jpg" alt="Ditsy floral seamless pattern preview, tile 23" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-24.jpg" alt="Ditsy floral seamless pattern preview, tile 24" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-25.jpg" alt="Ditsy floral seamless pattern preview, tile 25" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-26.jpg" alt="Ditsy floral seamless pattern preview, tile 26" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-27.jpg" alt="Ditsy floral seamless pattern preview, tile 27" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-29.jpg" alt="Ditsy floral seamless pattern preview, tile 29" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-30.jpg" alt="Ditsy floral seamless pattern preview, tile 30" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-31.jpg" alt="Ditsy floral seamless pattern preview, tile 31" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-32.jpg" alt="Ditsy floral seamless pattern preview, tile 32" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-34.jpg" alt="Ditsy floral seamless pattern preview, tile 34" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-35.jpg" alt="Ditsy floral seamless pattern preview, tile 35" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-36.jpg" alt="Ditsy floral seamless pattern preview, tile 36" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-37.jpg" alt="Ditsy floral seamless pattern preview, tile 37" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-38.jpg" alt="Ditsy floral seamless pattern preview, tile 38" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-39.jpg" alt="Ditsy floral seamless pattern preview, tile 39" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-40.jpg" alt="Ditsy floral seamless pattern preview, tile 40" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-41.jpg" alt="Ditsy floral seamless pattern preview, tile 41" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-42.jpg" alt="Ditsy floral seamless pattern preview, tile 42" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-43.jpg" alt="Ditsy floral seamless pattern preview, tile 43" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-44.jpg" alt="Ditsy floral seamless pattern preview, tile 44" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-45.jpg" alt="Ditsy floral seamless pattern preview, tile 45" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-46.jpg" alt="Ditsy floral seamless pattern preview, tile 46" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-47.jpg" alt="Ditsy floral seamless pattern preview, tile 47" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-48.jpg" alt="Ditsy floral seamless pattern preview, tile 48" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-49.jpg" alt="Ditsy floral seamless pattern preview, tile 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-50.jpg" alt="Ditsy floral seamless pattern preview, tile 50" loading="lazy" width="400" height="400">
       </div>
 
       <p class="gallery-note">
