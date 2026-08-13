@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<!--
+  Ditsy Florals -- seamless pattern gallery. Ships to https://djsluxx.github.io/seamless-patterns/
+  (public repo, GitHub Pages, static). Built by PIXEL (layout/CSS), copy by ECHO, assembled and
+  legally-conditioned by FORGE per cycles/013-warden.md. Do not reorder sections silently -- the
+  structure encodes the D-doctrine "free hooks, paid asks": hero -> #free -> #gallery -> #pack ->
+  #license -> #faq -> #how -> footer.
+
+  ZERO SOCIAL PROOF BY DESIGN, per org/state.json 2026-08-13 (no completed sales on this line).
+  Do not add any social-proof element to this page without new evidence.
+
+  AI DISCLOSURE: the literal required sentence appears in body text above the fold, in the hero,
+  before the first download button and before the first outbound Gumroad link (both of which are
+  further down this document). It is repeated in #license, in README.md, in LICENSE.txt, and in
+  the JSON-LD description at the bottom of this file.
+
+  ZERO THIRD-PARTY REQUESTS: no CDN, no webfont, no analytics, no third-party script, no iframe, no
+  cookie, no localStorage/sessionStorage write. System font stacks only. Favicon is an inline SVG
+  data URI. Every outbound link is an ordinary <a href> to Gumroad -- no overlay/embed script, no
+  checkout iframe -- carrying only a static per-position UTM (utm_source/utm_medium/utm_campaign),
+  never a visitor ID, click ID, timestamp, or anything else that varies per visitor.
+
+  This is a free pattern gallery and source repository. See cycles/013-warden.md R7-A for the
+  GitHub Pages commercial-use rule this page is written to stay clear of. The free content (5 full
+  downloads + a 49-tile preview gallery + the license/how-to content) is the substantive bulk of
+  the page; the paid pack is one ordinary outbound link, never the primary above-the-fold CTA.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ditsy Floral Seamless Patterns — Free Sampler + Pack</title>
+<meta name="description" content="5 free seamless ditsy floral patterns, no signup. Plus a 49-tile commercial pack. AI-made (SDXL), JPG, seamless verified by an edge test.">
+<link rel="canonical" href="https://djsluxx.github.io/seamless-patterns/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ditsy Florals — Seamless Pattern Tiles">
+<meta property="og:description" content="5 free seamless tiles, no email required. Full pack: 49 patterns, commercial license. Made with AI, machine-verified seamless.">
+<meta property="og:image" content="https://djsluxx.github.io/seamless-patterns/assets/og-image.jpg">
+<meta property="og:url" content="https://djsluxx.github.io/seamless-patterns/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FBF7ED" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B1F16" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234F6B3C'/%3E%3Ccircle cx='32' cy='24' r='6' fill='%23FBF7ED'/%3E%3Ccircle cx='22' cy='34' r='6' fill='%23FBF7ED'/%3E%3Ccircle cx='42' cy='34' r='6' fill='%23FBF7ED'/%3E%3Ccircle cx='32' cy='44' r='6' fill='%23FBF7ED'/%3E%3Ccircle cx='32' cy='34' r='5' fill='%23E7B23A'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#FBF7ED;
+    --paper-deep:#F1E8D2;
+    --card:#FFFFFF;
+    --ink:#262A1E;
+    --ink-soft:#5B6350;
+    --line:#E1DAC2;
+    --accent:#4F6B3C;
+    --accent-hover:#3B5029;
+    --accent-dark:#3B5029;
+    --accent-text:#3B5029;
+    --accent-soft:#E4EBD9;
+    --focus-ring:#2F6FED;
+    --radius-sm:8px;
+    --radius:12px;
+    --radius-lg:20px;
+    --radius-pill:999px;
+    --sp-1:8px; --sp-2:16px; --sp-3:24px; --sp-4:32px; --sp-5:48px; --sp-6:64px; --sp-7:96px;
+    --content-w:1120px;
+    --measure:620px;
+    --tile-size:150px;
+  }
+
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#1B1F16;
+      --paper-deep:#242A1D;
+      --card:#20251A;
+      --ink:#F3EFE2;
+      --ink-soft:#C7C2AE;
+      --line:#333829;
+      --accent:#5C7A46;
+      --accent-hover:#4A6338;
+      --accent-dark:#A9CB8E;
+      --accent-text:#A9CB8E;
+      --accent-soft:#2B3622;
+      --focus-ring:#7EB1FF;
+    }
+  }
+
+  *{ box-sizing:border-box; min-width:0; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3{
+    font-family:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    color:var(--ink);
+  }
+  h1,h2,p{ overflow-wrap:break-word; }
+  p{ margin:0 0 var(--sp-3); color:var(--ink); }
+  a{ color:inherit; }
+  ul{ margin:0; padding:0; list-style:none; }
+  img,svg{ display:block; max-width:100%; }
+
+  a:focus-visible,
+  button:focus-visible,
+  .btn:focus-visible{
+    outline:3px solid var(--focus-ring);
+    outline-offset:2px;
+    border-radius:var(--radius-sm);
+  }
+
+  .sr-only{
+    position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+    overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;
+  }
+
+  .wrap{
+    max-width:var(--content-w);
+    margin-inline:auto;
+    padding-inline:var(--sp-4);
+  }
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;
+    top:0;
+    z-index:20;
+    background:var(--paper);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:var(--sp-3);
+    padding-block:var(--sp-2);
+  }
+  .logo{
+    font-family:Georgia,"Iowan Old Style",serif;
+    font-weight:700;
+    font-size:21px;
+    letter-spacing:0.01em;
+    color:var(--ink);
+    text-decoration:none;
+  }
+  .logo span{ color:var(--accent); }
+  .nav-links{
+    display:flex;
+    align-items:center;
+    gap:var(--sp-4);
+  }
+  .nav-links a{
+    font-size:15px;
+    font-weight:500;
+    color:var(--ink-soft);
+    text-decoration:none;
+  }
+  .nav-links a:hover{ color:var(--ink); }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    font-weight:700;
+    font-size:16px;
+    padding:13px 24px;
+    border-radius:var(--radius);
+    text-decoration:none;
+    border:1.5px solid transparent;
+    cursor:pointer;
+    line-height:1.2;
+  }
+  .btn-primary{
+    background:var(--accent);
+    color:#FFFDF8;
+  }
+  .btn-primary:hover{ background:var(--accent-hover); }
+  .btn-outline{
+    background:transparent;
+    border-color:var(--ink);
+    color:var(--ink);
+  }
+  .btn-outline:hover{ background:var(--ink); color:var(--paper); }
+  .btn-sm{
+    font-size:14px;
+    padding:9px 16px;
+    width:100%;
+  }
+  .btn-header{
+    font-size:14.5px;
+    padding:9px 18px;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{ padding-block:var(--sp-5) var(--sp-6); }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:var(--sp-5);
+    align-items:center;
+  }
+  .kicker{
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    font-size:13.5px;
+    font-weight:700;
+    color:var(--accent-dark);
+    background:var(--accent-soft);
+    padding:7px 14px;
+    border-radius:var(--radius-pill);
+    margin-bottom:var(--sp-3);
+  }
+  h1{
+    font-size:clamp(2rem, 1.5rem + 2.2vw, 3rem);
+    line-height:1.18;
+    font-weight:700;
+    margin:0 0 var(--sp-3);
+    max-width:var(--measure);
+  }
+  .subhead{
+    font-size:18.5px;
+    line-height:1.65;
+    color:var(--ink-soft);
+    max-width:var(--measure);
+    margin-bottom:var(--sp-3);
+  }
+  .ai-disclosure{
+    font-size:15.5px;
+    line-height:1.6;
+    color:var(--ink);
+    max-width:var(--measure);
+    margin-bottom:var(--sp-4);
+    padding:var(--sp-2) var(--sp-3);
+    background:var(--accent-soft);
+    border-radius:var(--radius);
+    border:1px solid var(--line);
+  }
+  .ai-disclosure strong{ color:var(--accent-dark); }
+  .cta-row{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:var(--sp-2);
+    margin-bottom:var(--sp-3);
+  }
+  .fine-print{
+    font-size:14px;
+    color:var(--ink-soft);
+    max-width:var(--measure);
+    margin:0;
+  }
+  .fine-print strong{ color:var(--ink); font-weight:700; }
+
+  .hero-art{ width:100%; }
+  .tile-demo{
+    width:100%;
+    aspect-ratio:4/3;
+    max-height:340px;
+    border-radius:var(--radius-lg);
+    border:1px solid var(--line);
+    background-image:url('assets/hero-tile.jpg');
+    background-repeat:repeat;
+    background-size:var(--tile-size) var(--tile-size);
+    background-position:center;
+  }
+  .tile-caption{
+    display:block;
+    text-align:center;
+    font-size:13.5px;
+    color:var(--ink-soft);
+    margin-top:var(--sp-2);
+  }
+  .tile-caption a{ color:var(--accent-dark); font-weight:600; text-decoration:underline; }
+
+  /* ---------- section head (shared) ---------- */
+  .section-head{ margin-bottom:var(--sp-4); max-width:var(--measure); }
+  .section-head h2{
+    font-size:clamp(1.6rem, 1.3rem + 1.1vw, 2.1rem);
+    font-weight:700;
+    line-height:1.28;
+    margin:var(--sp-2) 0 var(--sp-2);
+  }
+  .section-sub{
+    font-size:16.5px;
+    color:var(--ink-soft);
+    margin:0;
+  }
+
+  /* ---------- free tiles ---------- */
+  .free{ padding-block:var(--sp-6); border-top:1px solid var(--line); }
+  .free-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:var(--sp-3);
+    margin-top:var(--sp-4);
+  }
+  .free-card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+  }
+  .free-card img{ width:100%; aspect-ratio:1/1; object-fit:cover; }
+  .free-card-body{
+    padding:var(--sp-2) var(--sp-2) var(--sp-3);
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    flex:1;
+  }
+  .free-card h3{
+    font-size:15.5px;
+    font-weight:700;
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  }
+  .free-card .meta{
+    font-size:12.5px;
+    color:var(--ink-soft);
+    margin:0 0 6px;
+  }
+  .free-card .btn{ margin-top:auto; }
+  .free-note{
+    margin-top:var(--sp-4);
+    font-size:14px;
+    color:var(--ink-soft);
+    max-width:var(--measure);
+  }
+
+  /* ---------- gallery (49 preview thumbnails) ---------- */
+  .gallery{ padding-block:var(--sp-6); border-top:1px solid var(--line); }
+  .gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(84px, 1fr));
+    gap:8px;
+    margin-top:var(--sp-4);
+  }
+  .gallery-grid img{
+    width:100%;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    border-radius:var(--radius-sm);
+    border:1px solid var(--line);
+  }
+  .gallery-note{
+    margin-top:var(--sp-4);
+    font-size:14px;
+    color:var(--ink-soft);
+    max-width:var(--measure);
+  }
+  .gallery-cta{ margin-top:var(--sp-3); }
+
+  /* ---------- pack (paid) ---------- */
+  .pack{ padding-block:var(--sp-6); border-top:1px solid var(--line); background:var(--paper-deep); }
+  .pack-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:var(--sp-5);
+    align-items:center;
+  }
+  .pack-art img{
+    width:100%;
+    border-radius:var(--radius-lg);
+    border:1px solid var(--line);
+  }
+  .pack-copy h2{
+    font-size:clamp(1.5rem, 1.25rem + 1vw, 2rem);
+    font-weight:700;
+    line-height:1.28;
+    margin:var(--sp-2) 0 var(--sp-3);
+    max-width:var(--measure);
+  }
+  .pack-copy p{
+    font-size:16.5px;
+    color:var(--ink-soft);
+    max-width:var(--measure);
+  }
+  .pack-list{
+    margin:var(--sp-3) 0 var(--sp-4);
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .pack-list li{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    font-size:15.5px;
+    color:var(--ink);
+  }
+  .pack-list svg{ flex:none; margin-top:3px; }
+  .price-row{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    margin-bottom:var(--sp-3);
+  }
+  .price-amount{
+    font-family:Georgia,"Iowan Old Style",serif;
+    font-size:44px;
+    font-weight:700;
+    color:var(--ink);
+    line-height:1;
+  }
+  .price-terms{ font-size:14.5px; color:var(--ink-soft); }
+  .pack-cta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:var(--sp-2);
+    align-items:center;
+  }
+  .pack-alt{
+    font-size:14px;
+    color:var(--ink-soft);
+    margin-top:var(--sp-3);
+    margin-bottom:0;
+  }
+  .pack-alt a{ color:var(--accent-dark); font-weight:600; text-decoration:underline; }
+
+  /* ---------- license / disclosure ---------- */
+  .license{ padding-block:var(--sp-6); border-top:1px solid var(--line); }
+  .license-card{
+    max-width:760px;
+  }
+  .license h2{
+    font-size:clamp(1.5rem, 1.25rem + 1vw, 1.9rem);
+    font-weight:700;
+    line-height:1.3;
+    margin:var(--sp-2) 0 var(--sp-3);
+  }
+  .license p{
+    font-size:16px;
+    color:var(--ink-soft);
+    max-width:var(--measure);
+  }
+  .license p strong{ color:var(--ink); }
+  .takedown{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:var(--sp-3);
+  }
+  .takedown p{ margin:0; color:var(--ink); font-size:15.5px; }
+  .takedown a{ color:var(--accent-dark); font-weight:600; text-decoration:underline; }
+
+  /* ---------- FAQ ---------- */
+  .faq{ padding-block:var(--sp-6); border-top:1px solid var(--line); background:var(--paper-deep); }
+  .faq-list{ max-width:760px; margin-top:var(--sp-3); }
+  .faq-item{ padding-block:var(--sp-3); border-bottom:1px solid var(--line); }
+  .faq-item:last-child{ border-bottom:none; }
+  .faq-item h3{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    font-size:16.5px;
+    font-weight:700;
+    margin:0 0 6px;
+    color:var(--ink);
+  }
+  .faq-item p{
+    font-size:15.5px;
+    color:var(--ink-soft);
+    margin:0;
+    max-width:var(--measure);
+  }
+
+  /* ---------- how to use ---------- */
+  .how{ padding-block:var(--sp-6); border-top:1px solid var(--line); }
+  .how-list{
+    margin-top:var(--sp-3);
+    display:flex;
+    flex-wrap:wrap;
+    gap:var(--sp-2) var(--sp-4);
+    max-width:var(--content-w);
+  }
+  .how-list li{
+    font-size:15.5px;
+    color:var(--ink-soft);
+    flex:1 1 220px;
+  }
+  .how-list strong{ color:var(--ink); }
+
+  /* ---------- footer ---------- */
+  footer.site{
+    border-top:1px solid var(--line);
+    padding-block:var(--sp-4);
+  }
+  .footer-row{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:var(--sp-3);
+  }
+  .footer-brand{
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+  }
+  .footer-brand .logo{ font-size:18px; }
+  .footer-brand span{ font-size:13.5px; color:var(--ink-soft); max-width:340px; }
+  .footer-links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:var(--sp-3);
+  }
+  .footer-links a{
+    font-size:14px;
+    color:var(--ink-soft);
+    text-decoration:none;
+  }
+  .footer-links a:hover{ color:var(--ink); }
+  .footer-takedown{
+    font-size:13px;
+    color:var(--ink-soft);
+    margin-top:var(--sp-3);
+    max-width:var(--content-w);
+  }
+  .footer-takedown a{ color:var(--accent-dark); font-weight:600; text-decoration:underline; }
+  .copyright{
+    font-size:13px;
+    color:var(--ink-soft);
+    margin-top:var(--sp-3);
+  }
+
+  @media (max-width:640px){
+    .nav-links{ display:none; }
+    :root{ --tile-size:110px; }
+    .free-grid{ grid-template-columns:repeat(2,1fr); }
+    .gallery-grid{ grid-template-columns:repeat(auto-fill, minmax(68px, 1fr)); }
+  }
+
+  @media (min-width:560px){
+    .free-grid{ grid-template-columns:repeat(3,1fr); }
+  }
+
+  @media (min-width:900px){
+    :root{ --tile-size:190px; }
+    .hero-grid{ grid-template-columns:1.05fr 0.95fr; }
+    .pack-grid{ grid-template-columns:0.95fr 1.05fr; }
+    .free-grid{ grid-template-columns:repeat(5,1fr); }
+    .tile-demo{ max-height:400px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">Seamless<span>Patterns</span></a>
+    <nav class="nav-links" aria-label="Section">
+      <a href="#free">Free tiles</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#pack">Full pack</a>
+      <a href="#license">License</a>
+    </nav>
+    <a class="btn btn-outline btn-header" href="#free">Download 5 free</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="kicker">Free gallery + a companion pack &middot; machine-verified seamless</span>
+        <h1>Ditsy Floral Seamless Patterns — Start With 5 Free Tiles</h1>
+        <p class="subhead">
+          Small-scale scattered floral repeat patterns for fabric mockups, wrapping paper,
+          stickers, stationery, and print-on-demand products. Download 5 tiles free right now,
+          no account and no email required to get the files from this page &mdash; then look at
+          the full 49-tile pack with a commercial license if you need more palettes.
+        </p>
+        <p class="ai-disclosure">
+          <strong>Made with AI.</strong> These patterns were generated with Stable Diffusion XL
+          on our own hardware, then selected, checked and prepared by us.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#free">Download 5 free tiles</a>
+          <a class="btn btn-outline" href="#pack">See the full pack</a>
+        </div>
+
+        <p class="fine-print">
+          <strong>Free:</strong> 5 tiles, JPG, 4000&times;4000px, direct download from this page,
+          no email, no checkout. <strong>Full pack:</strong> 49 tiles, one-time price, commercial
+          license, sold separately on Gumroad.
+        </p>
+      </div>
+
+      <div class="hero-art">
+        <div class="tile-demo" role="img" aria-label="A single ditsy floral pattern tile repeated across a grid with no visible seam, demonstrating that the pattern tiles seamlessly in every direction"></div>
+        <span class="tile-caption">One tile, repeated &mdash; no seam. <a href="#free">Grab it free below</a>.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FREE TILES (the hook, first) ================= -->
+  <section class="free" id="free">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Start here &mdash; free, no email</span>
+        <h2>5 free seamless tiles</h2>
+        <p class="section-sub">
+          The same format as the full pack &mdash; high-quality JPG, 4000&times;4000px, seam-tested. Click
+          any tile to download it straight to your device.
+        </p>
+      </div>
+
+      <div class="free-grid">
+        <div class="free-card">
+          <img src="assets/previews/ditsy-floral-01.jpg" alt="Ditsy floral seamless pattern tile — small daisies on a teal background, repeating" loading="lazy" width="400" height="400">
+          <div class="free-card-body">
+            <h3>Daisies &middot; Teal</h3>
+            <p class="meta">JPG &middot; 4000&times;4000px</p>
+            <a class="btn btn-outline btn-sm" href="assets/free/ditsy-floral-01.jpg" download="ditsy-floral-daisies-teal.jpg">Download</a>
+          </div>
+        </div>
+        <div class="free-card">
+          <img src="assets/previews/ditsy-floral-10.jpg" alt="Ditsy floral seamless pattern tile — small sunflowers on a yellow background, repeating" loading="lazy" width="400" height="400">
+          <div class="free-card-body">
+            <h3>Sunflowers &middot; Yellow</h3>
+            <p class="meta">JPG &middot; 4000&times;4000px</p>
+            <a class="btn btn-outline btn-sm" href="assets/free/ditsy-floral-10.jpg" download="ditsy-floral-sunflowers-yellow.jpg">Download</a>
+          </div>
+        </div>
+        <div class="free-card">
+          <img src="assets/previews/ditsy-floral-20.jpg" alt="Ditsy floral seamless pattern tile — small poppies on a sage green background, repeating" loading="lazy" width="400" height="400">
+          <div class="free-card-body">
+            <h3>Poppies &middot; Sage</h3>
+            <p class="meta">JPG &middot; 4000&times;4000px</p>
+            <a class="btn btn-outline btn-sm" href="assets/free/ditsy-floral-20.jpg" download="ditsy-floral-poppies-sage.jpg">Download</a>
+          </div>
+        </div>
+        <div class="free-card">
+          <img src="assets/previews/ditsy-floral-30.jpg" alt="Ditsy floral seamless pattern tile — small peonies on a sage green background, repeating" loading="lazy" width="400" height="400">
+          <div class="free-card-body">
+            <h3>Peonies &middot; Sage</h3>
+            <p class="meta">JPG &middot; 4000&times;4000px</p>
+            <a class="btn btn-outline btn-sm" href="assets/free/ditsy-floral-30.jpg" download="ditsy-floral-peonies-sage.jpg">Download</a>
+          </div>
+        </div>
+        <div class="free-card">
+          <img src="assets/previews/ditsy-floral-45.jpg" alt="Ditsy floral seamless pattern tile — small poppies on a beige background, repeating" loading="lazy" width="400" height="400">
+          <div class="free-card-body">
+            <h3>Poppies &middot; Beige</h3>
+            <p class="meta">JPG &middot; 4000&times;4000px</p>
+            <a class="btn btn-outline btn-sm" href="assets/free/ditsy-floral-45.jpg" download="ditsy-floral-poppies-beige.jpg">Download</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="free-note">
+        Each of these five passed the same automated seam-continuity test as the paid pack &mdash; the
+        method is explained in <a href="#license">License &amp; how these are made</a>. Free to
+        use commercially, same terms as the full pack.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY (all 49 pack tiles, preview only) ================= -->
+  <section class="gallery" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Preview &mdash; not downloadable at this size</span>
+        <h2>All 49 patterns in the pack</h2>
+        <p class="section-sub">
+          Every tile in the companion 49-pattern pack, shown here as a small preview so you can see
+          the range before deciding whether to get the full pack. These previews are downscaled and
+          compressed for the page &mdash; the pack itself ships each tile at full 4000&times;4000px.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <img src="assets/previews/ditsy-floral-01.jpg" alt="Ditsy floral seamless pattern preview, tile 1 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-02.jpg" alt="Ditsy floral seamless pattern preview, tile 2 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-03.jpg" alt="Ditsy floral seamless pattern preview, tile 3 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-04.jpg" alt="Ditsy floral seamless pattern preview, tile 4 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-05.jpg" alt="Ditsy floral seamless pattern preview, tile 5 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-06.jpg" alt="Ditsy floral seamless pattern preview, tile 6 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-07.jpg" alt="Ditsy floral seamless pattern preview, tile 7 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-08.jpg" alt="Ditsy floral seamless pattern preview, tile 8 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-09.jpg" alt="Ditsy floral seamless pattern preview, tile 9 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-10.jpg" alt="Ditsy floral seamless pattern preview, tile 10 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-11.jpg" alt="Ditsy floral seamless pattern preview, tile 11 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-12.jpg" alt="Ditsy floral seamless pattern preview, tile 12 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-13.jpg" alt="Ditsy floral seamless pattern preview, tile 13 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-14.jpg" alt="Ditsy floral seamless pattern preview, tile 14 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-15.jpg" alt="Ditsy floral seamless pattern preview, tile 15 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-16.jpg" alt="Ditsy floral seamless pattern preview, tile 16 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-17.jpg" alt="Ditsy floral seamless pattern preview, tile 17 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-18.jpg" alt="Ditsy floral seamless pattern preview, tile 18 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-19.jpg" alt="Ditsy floral seamless pattern preview, tile 19 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-20.jpg" alt="Ditsy floral seamless pattern preview, tile 20 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-21.jpg" alt="Ditsy floral seamless pattern preview, tile 21 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-22.jpg" alt="Ditsy floral seamless pattern preview, tile 22 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-23.jpg" alt="Ditsy floral seamless pattern preview, tile 23 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-24.jpg" alt="Ditsy floral seamless pattern preview, tile 24 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-25.jpg" alt="Ditsy floral seamless pattern preview, tile 25 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-26.jpg" alt="Ditsy floral seamless pattern preview, tile 26 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-27.jpg" alt="Ditsy floral seamless pattern preview, tile 27 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-29.jpg" alt="Ditsy floral seamless pattern preview, tile 29 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-30.jpg" alt="Ditsy floral seamless pattern preview, tile 30 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-31.jpg" alt="Ditsy floral seamless pattern preview, tile 31 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-32.jpg" alt="Ditsy floral seamless pattern preview, tile 32 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-33.jpg" alt="Ditsy floral seamless pattern preview, tile 33 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-34.jpg" alt="Ditsy floral seamless pattern preview, tile 34 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-35.jpg" alt="Ditsy floral seamless pattern preview, tile 35 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-36.jpg" alt="Ditsy floral seamless pattern preview, tile 36 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-37.jpg" alt="Ditsy floral seamless pattern preview, tile 37 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-38.jpg" alt="Ditsy floral seamless pattern preview, tile 38 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-39.jpg" alt="Ditsy floral seamless pattern preview, tile 39 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-40.jpg" alt="Ditsy floral seamless pattern preview, tile 40 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-41.jpg" alt="Ditsy floral seamless pattern preview, tile 41 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-42.jpg" alt="Ditsy floral seamless pattern preview, tile 42 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-43.jpg" alt="Ditsy floral seamless pattern preview, tile 43 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-44.jpg" alt="Ditsy floral seamless pattern preview, tile 44 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-45.jpg" alt="Ditsy floral seamless pattern preview, tile 45 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-46.jpg" alt="Ditsy floral seamless pattern preview, tile 46 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-47.jpg" alt="Ditsy floral seamless pattern preview, tile 47 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-48.jpg" alt="Ditsy floral seamless pattern preview, tile 48 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-49.jpg" alt="Ditsy floral seamless pattern preview, tile 49 of 49" loading="lazy" width="400" height="400">
+        <img src="assets/previews/ditsy-floral-50.jpg" alt="Ditsy floral seamless pattern preview, tile 50 of 49" loading="lazy" width="400" height="400">
+      </div>
+
+      <p class="gallery-note">
+        We reverse-image checked a sample of these patterns and found no near-identical existing
+        design. See <a href="#license">License &amp; how these are made</a> for what that check
+        did and did not cover, and for how to reach us if something looks wrong.
+      </p>
+      <p class="gallery-cta">
+        <a class="btn btn-outline btn-sm" style="width:auto;display:inline-flex;" href="https://salama62.gumroad.com/l/ditsy-florals-seamless?utm_source=gh-patterns&utm_medium=owned&utm_campaign=gallery" target="_blank" rel="noopener noreferrer">See the full pack on Gumroad</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= PACK (the ask) ================= -->
+  <section class="pack" id="pack">
+    <div class="wrap pack-grid">
+      <div class="pack-art">
+        <img src="assets/pack-preview.jpg" alt="Grid of Ditsy Florals seamless pattern tiles shown in multiple colourways — sage, terracotta, dusty blue, cream, and navy" loading="lazy" width="900" height="558">
+      </div>
+      <div class="pack-copy">
+        <span class="kicker">Like these? There are 44 more</span>
+        <h2>Ditsy Florals &mdash; 49 Seamless Patterns</h2>
+        <p>
+          The full set of ditsy floral repeating patterns in sage greens, creams, dusty blues,
+          terracottas, navy, and blush &mdash; for print-on-demand, stationery, fabric, and packaging.
+        </p>
+
+        <ul class="pack-list">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9.5l3.5 3.5L15 4.5" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>49 patterns, JPG, 4000&times;4000px each</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9.5l3.5 3.5L15 4.5" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Commercial license &mdash; sell physical or digital products you make with them</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9.5l3.5 3.5L15 4.5" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Unlimited print runs, no royalties, no expiry</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9.5l3.5 3.5L15 4.5" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Every tile machine-tested for seamlessness &mdash; report and test script included</span>
+          </li>
+        </ul>
+
+        <div class="price-row">
+          <span class="price-amount">$29</span>
+          <span class="price-terms">one-time &middot; not a subscription</span>
+        </div>
+
+        <div class="pack-cta-row">
+          <a class="btn btn-primary" href="https://salama62.gumroad.com/l/ditsy-florals-seamless?utm_source=gh-patterns&utm_medium=owned&utm_campaign=pack-primary" target="_blank" rel="noopener noreferrer">Get the full pack on Gumroad &mdash; $29</a>
+        </div>
+        <p class="pack-alt">
+          Not ready to buy? Try the <a href="https://salama62.gumroad.com/l/ditsy-florals-free-sampler?utm_source=gh-patterns&utm_medium=owned&utm_campaign=pack-sampler" target="_blank" rel="noopener noreferrer">pay-what-you-want sampler</a> on Gumroad instead (same 5 tiles as above, $0 or more; Gumroad requires an email at checkout to deliver the download).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LICENSE / AI DISCLOSURE (honesty, no proof-block substitute) ================= -->
+  <section class="license" id="license">
+    <div class="wrap license-card">
+      <span class="kicker">Honestly</span>
+      <h2>Made with AI. Verified, not just claimed.</h2>
+      <p>
+        Every tile on this page was generated with Stable Diffusion XL, run on our own hardware,
+        then selected and checked by hand before it shipped. That's the honest version of "made
+        with AI" &mdash; no claim beyond what actually happened.
+      </p>
+      <p>
+        <strong>How "seamless" is checked:</strong> each tile is rolled so its edges meet in the
+        middle, then measured for discontinuity along that seam &mdash; a seamless tile shows no more
+        contrast there than anywhere else in the image. The full pack ships with the per-tile
+        numbers and the test script, so you can re-run it yourself instead of taking our word for it.
+      </p>
+      <p>
+        <strong>IP check:</strong> we reverse-image checked a sample of these patterns and found
+        no near-identical existing design. That is a spot check, not a guarantee &mdash; see the
+        takedown note below.
+      </p>
+      <p>
+        <strong>The license, honestly:</strong> royalty-free means you pay once and never owe us
+        again &mdash; it does not mean copyright-free. This license is non-exclusive: other buyers get
+        the same patterns. These are AI-generated images, which generally cannot be registered for
+        copyright, so neither we nor you can stop someone else from making a similar pattern. You
+        may not resell or redistribute the pattern files themselves &mdash; sell things you make with
+        them. Check your platform's AI-content policy before you list; every marketplace sets its
+        own rules and we can't guarantee any particular platform's approval.
+      </p>
+      <p class="fine-print">
+        The 5 free tiles are covered by <a href="LICENSE.txt">LICENSE.txt</a> &mdash; a permission we
+        grant the moment you download them, not a contract you sign. Refunds on the paid pack: if
+        the files don't work as described, email within 14 days.
+      </p>
+
+      <div class="takedown">
+        <p><strong>Think one of these looks like your design?</strong> Email
+        <a href="mailto:danielsalama88@gmail.com">danielsalama88@gmail.com</a> with a link and we
+        will take it down first and discuss afterwards. We would rather remove a pattern than
+        argue about one.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Are these patterns AI-generated?</h3>
+          <p>Yes. Every tile was made with Stable Diffusion XL (SDXL), a local AI image model. We
+          say this upfront rather than in the fine print.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I use these commercially &mdash; on things I sell?</h3>
+          <p>The 49-tile pack includes a commercial license: you can use the patterns on physical
+          or digital products you sell. The free 5-tile download on this page includes its own
+          license file &mdash; read it before using those tiles commercially, since the free and paid
+          licenses are documented separately. Neither license lets you resell or redistribute the
+          pattern files themselves; you're licensing the right to sell things you make with them,
+          not the files as a product.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What file format do I get?</h3>
+          <p>JPG only, 4000&times;4000px, for both the free tiles and the full pack. We don't ship
+          PNG, SVG, or any vector/layered format &mdash; if your workflow needs one of those, this
+          pack isn't a fit yet.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do you know the patterns are actually seamless?</h3>
+          <p>We don't ask you to eyeball it. Each tile is run through an automated edge-continuity
+          test &mdash; the tile is virtually rolled so opposite edges meet in the middle, then the seam
+          is measured for visible discontinuity. The test script and the per-tile pass report ship
+          inside the full pack so you can verify it yourself instead of trusting our word for it.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Will these work for print-on-demand / POD platforms?</h3>
+          <p>They're designed to tile cleanly for that use case (mugs, stickers, fabric, wrapping
+          paper, phone cases), but every POD platform and marketplace sets its own AI-content
+          policy. Check your specific platform's current rules before listing &mdash; we can't
+          guarantee any platform's approval, and that can change without notice on their end, not
+          ours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOW TO USE ================= -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Use them anywhere</h2>
+      </div>
+      <ul class="how-list">
+        <li><strong>Canva:</strong> upload a tile, set it as a background, or use a tiling effect.</li>
+        <li><strong>Photoshop:</strong> Edit &gt; Define Pattern, then fill any layer or shape.</li>
+        <li><strong>Illustrator:</strong> drag a tile into Swatches, then fill any shape.</li>
+        <li><strong>Procreate:</strong> insert the image and duplicate/arrange, or use as a canvas fill.</li>
+        <li><strong>Print-on-demand:</strong> upload directly &mdash; 4000&times;4000px covers most print requirements.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap footer-row">
+    <div class="footer-brand">
+      <a class="logo" href="#top">Seamless<span>Patterns</span></a>
+      <span>AI-generated, machine-verified seamless pattern tiles for makers and sellers. A Vibe Org project.</span>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#free">Free tiles</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#pack">Full pack</a>
+      <a href="#license">License &amp; AI disclosure</a>
+      <a href="LICENSE.txt">LICENSE.txt</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://salama62.gumroad.com/l/ditsy-florals-seamless?utm_source=gh-patterns&utm_medium=owned&utm_campaign=footer" target="_blank" rel="noopener noreferrer">Gumroad</a>
+    </nav>
+  </div>
+  <div class="wrap footer-takedown">
+    <p><strong>Think one of these looks like your design?</strong> Email
+    <a href="mailto:danielsalama88@gmail.com">danielsalama88@gmail.com</a> with a link and we will
+    take it down first and discuss afterwards. We would rather remove a pattern than argue about
+    one.</p>
+  </div>
+  <div class="wrap">
+    <p class="copyright">Vibe Org &middot; danielsalama88@gmail.com &middot; Patterns made with AI, disclosed above.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://djsluxx.github.io/seamless-patterns/#page",
+      "name": "Ditsy Floral Seamless Patterns \u2014 Free Sampler + Pack",
+      "description": "Made with AI. These patterns were generated with Stable Diffusion XL on our own hardware, then selected, checked and prepared by us. A free gallery of ditsy floral seamless pattern tiles: 5 full-size JPG downloads, no signup, plus a 49-tile preview gallery for a companion commercial pack.",
+      "url": "https://djsluxx.github.io/seamless-patterns/",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Seamless Patterns",
+        "url": "https://djsluxx.github.io/seamless-patterns/"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": "5 free seamless pattern tiles",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "ImageObject",
+              "contentUrl": "https://djsluxx.github.io/seamless-patterns/assets/free/ditsy-floral-01.jpg",
+              "thumbnailUrl": "https://djsluxx.github.io/seamless-patterns/assets/previews/ditsy-floral-01.jpg",
+              "encodingFormat": "image/jpeg",
+              "width": "4000",
+              "height": "4000",
+              "license": "https://djsluxx.github.io/seamless-patterns/LICENSE.txt",
+              "acquireLicensePage": "https://djsluxx.github.io/seamless-patterns/LICENSE.txt",
+              "creditText": "Vibe Org"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "ImageObject",
+              "contentUrl": "https://djsluxx.github.io/seamless-patterns/assets/free/ditsy-floral-10.jpg",
+              "thumbnailUrl": "https://djsluxx.github.io/seamless-patterns/assets/previews/ditsy-floral-10.jpg",
+              "encodingFormat": "image/jpeg",
+              "width": "4000",
+              "height": "4000",
+              "license": "https://djsluxx.github.io/seamless-patterns/LICENSE.txt",
+              "acquireLicensePage": "https://djsluxx.github.io/seamless-patterns/LICENSE.txt",
+              "creditText": "Vibe Org"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "ImageObject",
+              "contentUrl": "https://djsluxx.github.io/seamless-patterns/assets/free/ditsy-floral-20.jpg",
+              "thumbnailUrl": "https://djsluxx.github.io/seamless-patterns/assets/previews/ditsy-floral-20.jpg",
+              "encodingFormat": "image/jpeg",
+              "width": "4000",
+              "height": "4000",
+              "license": "https://djsluxx.github.io/seamless-patterns/LICENSE.txt",
+              "acquireLicensePage": "https://djsluxx.github.io/seamless-patterns/LICENSE.txt",
+              "creditText": "Vibe Org"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "ImageObject",
+              "contentUrl": "https://djsluxx.github.io/seamless-patterns/assets/free/ditsy-floral-30.jpg",
+              "thumbnailUrl": "https://djsluxx.github.io/seamless-patterns/assets/previews/ditsy-floral-30.jpg",
+              "encodingFormat": "image/jpeg",
+              "width": "4000",
+              "height": "4000",
+              "license": "https://djsluxx.github.io/seamless-patterns/LICENSE.txt",
+              "acquireLicensePage": "https://djsluxx.github.io/seamless-patterns/LICENSE.txt",
+              "creditText": "Vibe Org"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "ImageObject",
+              "contentUrl": "https://djsluxx.github.io/seamless-patterns/assets/free/ditsy-floral-45.jpg",
+              "thumbnailUrl": "https://djsluxx.github.io/seamless-patterns/assets/previews/ditsy-floral-45.jpg",
+              "encodingFormat": "image/jpeg",
+              "width": "4000",
+              "height": "4000",
+              "license": "https://djsluxx.github.io/seamless-patterns/LICENSE.txt",
+              "acquireLicensePage": "https://djsluxx.github.io/seamless-patterns/LICENSE.txt",
+              "creditText": "Vibe Org"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://djsluxx.github.io/seamless-patterns/#pack",
+      "name": "Ditsy Florals \u2014 49 Seamless Patterns",
+      "description": "Made with AI. These patterns were generated with Stable Diffusion XL on our own hardware, then selected, checked and prepared by us. A free gallery of ditsy floral seamless pattern tiles: 5 full-size JPG downloads, no signup, plus a 49-tile preview gallery for a companion commercial pack. The 49-tile pack (JPG, 4000x4000px each) includes a commercial license.",
+      "image": "https://djsluxx.github.io/seamless-patterns/assets/pack-preview.jpg",
+      "brand": {
+        "@type": "Organization",
+        "name": "Vibe Org"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://salama62.gumroad.com/l/ditsy-florals-seamless",
+        "price": "29.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+# R7-B (WARDEN cycle 013): the source directory this build reads from
+# contains the entire paid product. None of the following may ever be
+# tracked in this repo. This file is a safety net; scripts/preflight_check.py
+# is the enforced gate (run before every push).
+
+# The paid product itself, and anything derived straight from it
+*.zip
+tiles/
+gen_1024/
+gen_*/
+rejected/
+
+# Internal generation prompts — never shipped to buyers (see SCREENING.txt)
+prompts.txt
+prompts*
+
+# Build/report artifacts from the pattern-factory pipeline
+build_log.txt
+pack_report.json
+screen_progress.png
+contact_sheet_*.png
+cover.png
+
+# Local / OS / editor noise
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
